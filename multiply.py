@@ -1,3 +1,2 @@
-a=10 * 2000
-b= 1000
-c= 7000
+a=input("Enter value")
+print(a)
